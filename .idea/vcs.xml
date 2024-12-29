@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/GroupWebpage" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/GroupWebpage/ITSC3155_GroupWebpage_Activity" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Recitations" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Software_Engineering" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/TestProject/ITSC3155_FinalProject" vcs="Git" />
+  </component>
+</project>
